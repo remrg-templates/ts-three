@@ -1,9 +1,10 @@
 name: remrg/ts-three
-
+track: branch/remrg/v1
 version: 1.0.0
-description: 
+description: 'Remrg TypeScript Vite'
 type: feature
 license: MIT
 access: public
+
 roots:
-- ts-vite
+  - ts-vite
